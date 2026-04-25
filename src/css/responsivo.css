@@ -1,0 +1,56 @@
+@media (max-width: 768px) {
+
+    /* HEADER */
+    .header .container {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .menu {
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+    }
+
+    .btn {
+        width: 100%;
+        text-align: center;
+    }
+
+    /* HERO */
+    .hero {
+        height: auto;
+        padding: 80px 20px;
+    }
+
+    .hero h1 {
+        font-size: 28px;
+    }
+
+    .hero p {
+        font-size: 14px;
+    }
+
+    /* GRID */
+    .grid {
+        grid-template-columns: 1fr;
+    }
+
+    /* FORM */
+    form {
+        width: 100%;
+    }
+
+}
+
+@media (max-width: 1024px) {
+
+    .hero h1 {
+        font-size: 36px;
+    }
+
+    .container {
+        padding: 20px 30px;
+    }
+
+}

@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="GBLab Impressões 3D - Protótipos e peças personalizadas.">
+
+    <title>GBLab Impressões 3D</title>
+
+    <!-- FONTE -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <!-- ÍCONES -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <link rel="stylesheet" href="src/css/reset.css">
+    <link rel="stylesheet" href="src/css/style.css">
+    <link rel="stylesheet" href="src/css/responsivo.css">
+</head>
+
+<body>
+
+    <header class="header">
+        <div class="container">
+
+            <div class="logo">
+                <img src="src/Image/logo.jpeg" alt="Logo GBLab">
+
+                <div class="logo-texto">
+                    <span class="nome">GBLab</span>
+                    <span class="sub">Impressões 3D</span>
+                </div>
+            </div>
+
+            <div class="direita">
+                <nav>
+                    <ul class="menu">
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#sobre">Sobre</a></li>
+                        <li><a href="#servicos">Serviços</a></li>
+                        <li><a href="#contato">Contato</a></li>
+                    </ul>
+                </nav>
+
+                <a href="#" class="btn">Orçamento</a>
+            </div>
+
+        </div>
+    </header>
+
+    <main>
+
+        <section id="home" class="hero">
+            <div class="container">
+                <h1>Transformamos ideias em realidade com impressão 3D</h1>
+                <p>Protótipos, peças personalizadas e projetos sob medida.</p>
+                <a href="#" class="btn">Solicitar orçamento</a>
+            </div>
+        </section>
+
+        <section id="sobre" class="sobre">
+            <div class="container">
+
+                <h2>Sobre</h2>
+
+                <div class="card-sobre">
+
+                    <p>
+                        A <strong>GBLAB 3D Impressões</strong> trabalha com impressão 3D sob demanda, focando em peças
+                        pequenas, projetos personalizados e personagens.
+                    </p>
+
+                    <p>
+                        Atualmente contamos com uma única impressora, o que garante atenção total a cada trabalho e
+                        cuidado no acabamento de cada peça.
+                    </p>
+
+                    <p>
+                        Atendemos principalmente demandas simples, como protótipos, peças funcionais, itens
+                        personalizados e personagens decorativos.
+                    </p>
+
+                    <p>
+                        O objetivo é crescer de forma gradual, entregando qualidade e confiança em cada impressão
+                        realizada.
+                    </p>
+
+                </div>
+
+            </div>
+        </section>
+
+        <section id="servicos" class="servicos">
+            <div class="container">
+                <h2>Serviços</h2>
+
+                <div class="card">Peças pequenas sob medida</div>
+                <div class="card">Protótipos simples</div>
+                <div class="card">Personagens 3D personalizados</div>
+                <div class="card">Reprodução de modelos básicos</div>
+            </div>
+        </section>
+
+        <section id="projetos" class="projetos">
+            <div class="container">
+                <h2>Projetos</h2>
+
+                <div class="grid">
+
+                    <div class="card-img">
+                        <img src="src/Image/projeto1.png" alt="Projeto 1">
+                    </div>
+
+                    <div class="card-img">
+                        <img src="src/Image/projeto2.png" alt="Projeto 2">
+                    </div>
+
+                    <div class="card-img">
+                        <img src="src/Image/projeto3.png" alt="Projeto 3">
+                    </div>
+
+                </div>
+        </section>
+
+        <section id="contato" class="contato">
+            <div class="container">
+                <h2>Contato</h2>
+
+                <form id="form-contato">
+                    <input type="text" id="nome" placeholder="Nome" required>
+                    <input type="email" id="email" placeholder="Email" required>
+                    <textarea id="mensagem" placeholder="Mensagem" required></textarea>
+
+                    <button type="submit" class="btn" id="btn-enviar">
+                        Enviar
+                    </button>
+
+                    <span class="msg-sucesso">Mensagem enviada com sucesso!</span>
+                </form>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <p>© 2024 GBLab Impressões 3D</p>
+    </footer>
+
+    <!-- BOTÕES FLUTUANTES -->
+
+    <div class="floating-buttons">
+
+        <!-- WHATSAPP -->
+        <a href="https://wa.me/5519997757759?text=Olá,%20quero%20um%20orçamento" class="whatsapp" target="_blank">
+
+            <span class="tooltip">Fale conosco</span>
+            <i class="fab fa-whatsapp"></i>
+        </a>
+
+        <!-- INSTAGRAM -->
+        <a href="https://instagram.com/gblab_3d" class="instagram" target="_blank">
+
+            <span class="tooltip">Nos siga</span>
+            <i class="fab fa-instagram"></i>
+        </a>
+
+    </div>
+
+    <script src="src/js/script.js"></script>
+</body>
+
+</html>
